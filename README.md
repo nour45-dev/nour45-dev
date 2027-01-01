@@ -20,7 +20,7 @@ I build and run production systems end to end. Right now that's an education-cen
 
 ## Selected work
 
-**[Araij Manager Pro](https://github.com/nour45-dev/AraijManager)** · `JavaScript · Node.js · WebSockets · Capacitor`
+**[Araij Manager Pro](https://araijmanager.up.railway.app)** · `JavaScript · Node.js · WebSockets · Capacitor` · code private (client project)
 Offline-first platform for an education centre, in production: registration, monthly attendance, role-based access, Arabic PDF rosters and a Google Sheets audit log, with near-real-time sync across devices. Packaged as an Android app with Capacitor.
 
 **[ELM Platform](https://elm-eg.pages.dev)** · `React · Cloudflare Workers · D1` · code private (client project)
