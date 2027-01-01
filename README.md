@@ -20,16 +20,16 @@ I build and run production systems end to end. Right now that's an education-cen
 
 ## Selected work
 
-**[Araij Manager Pro](https://araijmanager.up.railway.app)** · `JavaScript · Node.js · WebSockets · Capacitor` · code private (client project)
+**Araij Manager Pro** · [live app](https://araijmanager.up.railway.app) · `JavaScript · Node.js · WebSockets · Capacitor` · code private (client project)
 Offline-first platform for an education centre, in production: registration, monthly attendance, role-based access, Arabic PDF rosters and a Google Sheets audit log, with near-real-time sync across devices. Packaged as an Android app with Capacitor.
 
-**[ELM Platform](https://elm-eg.pages.dev)** · `React · Cloudflare Workers · D1` · code private (client project)
+**ELM Platform** · [live app](https://elm-eg.pages.dev) · `React · Cloudflare Workers · D1` · code private (client project)
 Bilingual e-learning portal for Egyptian secondary students: video lessons, live sessions, instantly marked exams, a student wallet, parent reports and teacher dashboards.
 
 **[Children's Digital Library](https://github.com/nour45-dev/DigitalLibrary)** · `Node.js · Express · PostgreSQL · Prisma`
 School reading platform: grade-filtered books and stories with interactive voice narration, a JWT-secured teacher dashboard, server-side PDF extraction and reading analytics.
 
-**[AI Telegram registration bot](https://github.com/nour45-dev/ManagementCenter)** · `Python · Gemini API · Google Sheets · ReportLab`
+**AI Telegram registration bot** · `Python · Gemini API · Google Sheets · ReportLab` · code private (client project)
 Turns photos of handwritten Arabic registration forms into structured student records with Gemini Vision, syncs them to Google Sheets and generates Arabic PDF reports.
 
 **[Dual-engine WhatsApp bot](https://github.com/nour45-dev/WhatsApp-bot)** · `Node.js · Meta Cloud API · whatsapp-web.js · Docker`
